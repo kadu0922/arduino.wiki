@@ -1,5 +1,6 @@
 # LoRa + Arudino
 ## 設定
+# 設定値
 設定内容 | シリアル通信
 -- | --
 ノード種別設定 | Coordinator
@@ -16,6 +17,8 @@ UART   転送速度 | 115200
 自動送信間隔設定 | 5
 自動送信データ設定 | 1234567890(10個)
 
+# 配線図
+![](https://user-images.githubusercontent.com/31153352/100974550-c78da680-357f-11eb-82dc-f14cdb263b1c.png)
 
 ## 参考サイト
 - [ArduinoでLoRaを動かす](https://ta2mi.hatenablog.com/entry/2019/10/07/171134)
