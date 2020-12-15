@@ -2,6 +2,6 @@
 - ArduinoにはArduinoの設定などの詳細を記載
 # [LoRa](https://github.com/kadu0922/arduino/wiki/LoRa)
 - LoRaにはLoRaの設定などの詳細を記載
-# LoRa + Arduino
+# [LoRa + Arduino](https://github.com/kadu0922/arduino/wiki/LoRa---Arduino)
 # センサー
 - [ES920LRTH2](https://easel5.com/documents/files/ES920LRTH2%e3%83%97%e3%83%a9%e3%82%a4%e3%83%99%e3%83%bc%e3%83%88LoRa%e7%89%88.pdf)
