@@ -3,4 +3,4 @@
 # [LoRa](https://github.com/kadu0922/arduino/wiki/LoRa)
 - LoRaにはLoRaの設定などの詳細を記載
 # センサー
-[ES920LRTH2](https://easel5.com/documents/files/ES920LRTH2-%e5%8f%96%e6%89%b1%e8%aa%ac%e6%98%8e%e6%9b%b8-LoRaWAN%e7%89%88.pdf)
+[ES920LRTH2](https://easel5.com/documents/files/ES920LRTH2%e3%83%97%e3%83%a9%e3%82%a4%e3%83%99%e3%83%bc%e3%83%88LoRa%e7%89%88.pdf)
