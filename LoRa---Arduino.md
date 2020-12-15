@@ -20,5 +20,10 @@ UART   転送速度 | 115200
 # 配線図
 ![](https://user-images.githubusercontent.com/31153352/100974550-c78da680-357f-11eb-82dc-f14cdb263b1c.png)
 
+# 配線上の注意点
+- ES920LRをTera Termなどで捜査したならArduinoと一度切り離す必要がある
+- **ES920EBをUSB_PではなくBATTにする**
+![image](https://user-images.githubusercontent.com/31153352/100983830-345b6d80-358d-11eb-840e-bfcf381fb30c.png)
+
 ## 参考サイト
 - [ArduinoでLoRaを動かす](https://ta2mi.hatenablog.com/entry/2019/10/07/171134)
