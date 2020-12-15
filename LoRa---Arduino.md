@@ -1,5 +1,6 @@
 # LoRa + Arudino
 - LoRaモジュールをArduinoを使って設定値を書き込む
+- [code](https://github.com/kadu0922/arduino/blob/master/LoraSerial_1/LoraSerial_1.ino)
 ## 設定
 # 設定値
 設定内容 | シリアル通信
