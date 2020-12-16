@@ -25,15 +25,12 @@ UART   転送速度 | 115200
 Arduino | ES920LR
 -- | --
 GND | GND
-XXX | XXX
-XXX | XXX
-XXX | XXX
-XXX | XXX
-XXX | XXX
-XXX | XXX
-XXX | XXX
-XXX | XXX
-XXX | XXX
+5V | VCCRF
+5V | VCC
+D2 | PTA2/UARTO_TX
+D3 | PTA2/UARTO_RX
+D13 | RESETB
+
 # 配線上の注意点
 - ES920LRをTera Termなどで捜査したならArduinoと一度切り離す必要がある
 - **ES920EBをUSB_PではなくBATTにする**
