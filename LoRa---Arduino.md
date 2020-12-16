@@ -22,10 +22,10 @@ UART   転送速度 | 115200
 # 配線図
 ![](https://user-images.githubusercontent.com/31153352/100974550-c78da680-357f-11eb-82dc-f14cdb263b1c.png)
 # 接続ポート表
-設定内容 | シリアル通信
+Arduino | ES920LR
 -- | --
 Arduino | ES920LR 
-帯域幅 | 250
+GND | GND
 拡散率設定 | 12
 無線チャンネル設定 | 1
 PAN   ネットワークアドレス設定 | 0002
