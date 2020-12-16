@@ -39,4 +39,4 @@ D13 | RESETB
 ## 参考サイト
 - [ArduinoでLoRaを動かす](https://ta2mi.hatenablog.com/entry/2019/10/07/171134)
 
-### LoRa+Arduinoで送受信
+## LoRa+Arduinoで送受信
