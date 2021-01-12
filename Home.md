@@ -6,3 +6,5 @@
 - 設定や配線図などを記載
 # センサー
 - [ES920LRTH2](https://easel5.com/documents/files/ES920LRTH2%e3%83%97%e3%83%a9%e3%82%a4%e3%83%99%e3%83%bc%e3%83%88LoRa%e7%89%88.pdf)
+# RTC
+- ピンアサインなどの記載
