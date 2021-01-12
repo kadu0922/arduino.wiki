@@ -1,6 +1,9 @@
 # RTCでLoRa+Arduinoの起動時間の制御
+
 ## ピンアサインなどは以下を参照
 [RTC](https://github.com/kadu0922/arduino/wiki/RTC)
+[LoRa](https://github.com/kadu0922/arduino/wiki/LoRa)
+
 ## 配線上のピンアサイン
 **送受信両方**
 arduino | Lora
